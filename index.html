@@ -46,6 +46,13 @@
     .text {
       font-size: 1rem;
     }
+    .text h2 {
+      font-size: 1.15rem;
+      margin: 1rem 0 0.4rem;
+    }
+    .text h2:first-child {
+      margin-top: 0;
+    }
     .image-wrapper {
       text-align: center;
     }
@@ -70,6 +77,13 @@
       color: #555;
     }
 
+    a:focus-visible,
+    img:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 3px solid #1a73e8;
+      outline-offset: 2px;
+    }
+
     /* Responsiv */
     @media (max-width: 760px) {
       .content { grid-template-columns: 1fr; }
@@ -78,31 +92,35 @@
   </style>
 </head>
 <body>
-  <article class="card" role="article" aria-labelledby="title">
-    <header class="header">
-      <h1 id="title">Zebra — Kort fakta</h1>
-    </header>
+  <main>
+    <article class="card" aria-labelledby="title">
+      <header class="header">
+        <h1 id="title">Zebra — Kort fakta</h1>
+      </header>
 
-    <section class="content">
-      <div class="text">
-        <p>
-          Zebror är afrikanska hästdjur (släktet <em>Equus</em>) kända för sina svart-vita ränder.
-          Det finns tre huvudarter: savannzebra (plains/Grant’s), Grévyzebra och bergszebra. Zebror lever ofta i flockar
-          på savann och gräsmarker där de betar gräs. Ränderna är unika för varje individ och kan hjälpa till med
-          kamouflage i grupp, igenkänning mellan djur och möjligen avskräcka insekter.
-        </p>
+      <section class="content" aria-label="Om zebror">
+        <div class="text">
+          <h2>Beskrivning</h2>
+          <p>
+            Zebror är afrikanska hästdjur (släktet <em>Equus</em>) kända för sina svart-vita ränder.
+            Det finns tre huvudarter: savannzebra (plains/Grant's), Grévyzebra och bergszebra. Zebror lever ofta i flockar
+            på savann och gräsmarker där de betar gräs. Ränderna är unika för varje individ och kan hjälpa till med
+            kamouflage i grupp, igenkänning mellan djur och möjligen avskräcka insekter.
+          </p>
 
-        <p>
-          Zebror kan springa snabbt (över 60 km/h i kortare sträckor), har god hörsel och ett kraftigt spark som
-          försvar mot rovdjur. Ungar kallas föl och stannar nära modern i början av livet.
-        </p>
-      </div>
+          <h2>Beteende</h2>
+          <p>
+            Zebror kan springa snabbt (över 60 km/h i kortare sträckor), har god hörsel och ett kraftigt spark som
+            försvar mot rovdjur. Ungar kallas föl och stannar nära modern i början av livet.
+          </p>
+        </div>
 
-  
-
-   
-  </article>
-  <img src="images/153717005.jpg" alt="Zebra">
+        <figure class="image-wrapper">
+          <img src="images/153717005.jpg" alt="En zebra med svart-vita ränder som står på den afrikanska savannen">
+          <figcaption class="caption">En zebra i sin naturliga miljö.</figcaption>
+        </figure>
+      </section>
+    </article>
+  </main>
 </body>
 </html>
-
